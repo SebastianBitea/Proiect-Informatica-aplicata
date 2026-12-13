@@ -1,0 +1,43 @@
+[
+  {
+    "id": "start",
+    "nume": "Pachet Start",
+    "descriere": "Pentru apartament sau garsonieră.",
+    "pret": 1490,
+    "include": [
+      "2 camere de interior HD",
+      "Alarmă cu 2 senzori de mișcare",
+      "Montaj și configurare incluse"
+    ],
+    "imagine": "img/start.jpg",
+    "alt": "Cameră de supraveghere albă, de tip dom, montată pe tavanul unei încăperi"
+  },
+  {
+    "id": "confort",
+    "nume": "Pachet Confort",
+    "descriere": "Pentru casă cu curte.",
+    "pret": 3900,
+    "include": [
+      "4 camere (2 de interior și 2 de exterior 4K) cu înregistrator",
+      "Alarmă cu senzori la toate ușile",
+      "Interfon video",
+      "Montaj și configurare incluse"
+    ],
+    "imagine": "img/confort.jpg",
+    "alt": "Stâlp alb cu trei camere de supraveghere, într-o curte cu verdeață"
+  },
+  {
+    "id": "business",
+    "nume": "Pachet Business",
+    "descriere": "Pentru firme, magazine și birouri.",
+    "pret": 7800,
+    "include": [
+      "8 camere de exterior 4K cu înregistrator",
+      "Alarmă cu sirenă",
+      "Control acces cu cartelă",
+      "Montaj, configurare și mentenanță 12 luni"
+    ],
+    "imagine": "img/business.jpg",
+    "alt": "Cameră de supraveghere albă montată pe colțul unei clădiri de birouri cu geamuri"
+  }
+]

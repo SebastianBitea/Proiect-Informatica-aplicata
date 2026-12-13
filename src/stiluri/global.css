@@ -11,7 +11,8 @@
   --accent: #f2a900;          /* galben, pentru evidențieri */
   --text: #1d2433;            /* culoarea textului */
   --text-slab: #5a6478;       /* text secundar */
-  --fundal: #f5f7fb;          /* fundalul paginii */
+  --fundal-sus: #ffffff;       /* fundalul paginii: sus alb... */
+  --fundal-jos: #e6e8ec;       /* ...care trece lin spre gri deschis jos */
   --alb: #ffffff;
   --chenar: #d9dfeb;
   --raza: 12px;               /* cât de rotunjite sunt colțurile */
@@ -29,7 +30,10 @@ body {
   font-family: "Segoe UI", Roboto, Arial, sans-serif;
   line-height: 1.6;
   color: var(--text);
-  background: var(--fundal);
+  /* gradient = trecere lină de la o culoare la alta, de sus în jos.
+     fixed = gradientul stă pe loc când derulezi pagina */
+  background: linear-gradient(180deg, var(--fundal-sus), var(--fundal-jos)) fixed;
+  min-height: 100vh;
 }
 
 img {
@@ -282,4 +286,12 @@ footer a {
   nav ul {
     justify-content: center;
   }
+}
+
+/* S3: mesajul "Se încarcă…" / eroare de pe pagina Pachete */
+.mesaj {
+  padding: 24px;
+  text-align: center;
+  color: var(--text-slab);
+  font-style: italic;
 }
