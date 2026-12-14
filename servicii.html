@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="ro">
+  <!-- Pagina "Servicii": ce montează NexTech, cu poză, descriere și preț orientativ -->
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Servicii | NexTech</title>
+    <!-- Legăm fișierul de stiluri, comun pentru toate paginile (îl face Sebastian) -->
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <!-- ===== ANTET: este la fel pe toate paginile ===== -->
+    <header>
+      <p><strong>NexTech</strong> · Sisteme de securitate</p>
+      <nav>
+        <ul>
+          <li><a href="index.html">Acasă</a></li>
+          <li><a href="servicii.html" aria-current="page">Servicii</a></li>
+          <li><a href="pachete.html">Pachete</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- ===== CONȚINUTUL PRINCIPAL ===== -->
+    <main>
+      <h1>Serviciile noastre</h1>
+      <p>Montăm, configurăm și întreținem sisteme de securitate pentru case, apartamente și firme din Oradea.</p>
+
+      <!-- class="grila" = serviciile stau una lângă alta pe laptop și una sub alta pe telefon -->
+      <div class="grila">
+
+      <!-- Serviciul 1. class="card" = cutie albă cu colțuri rotunjite și umbră -->
+      <section id="camere" class="card">
+        <h2>Camere de supraveghere</h2>
+        <img src="img/camere.jpg" alt="Cameră de supraveghere albă montată pe peretele unei case" width="600" height="400" />
+        <p>Camere HD și 4K, de interior și de exterior, cu vedere pe timp de noapte. Imaginile le vezi live din aplicația de pe telefon.</p>
+        <p class="pret">Preț orientativ: de la 450 lei / cameră, cu montaj</p>
+      </section>
+
+      <!-- Serviciul 2 -->
+      <section id="alarme" class="card">
+        <h2>Sisteme de alarmă</h2>
+        <img src="img/alarma.jpg" alt="Tastatura unei centrale de alarmă montată lângă ușa de intrare" width="600" height="400" />
+        <p>Centrală de alarmă cu senzori de mișcare, senzori la uși și ferestre și sirenă. Primești notificare pe telefon când se declanșează.</p>
+        <p class="pret">Preț orientativ: de la 1.100 lei, cu montaj</p>
+      </section>
+
+      <!-- Serviciul 3 -->
+      <section id="acces" class="card">
+        <h2>Control acces</h2>
+        <img src="img/acces.jpg" alt="Cititor de cartele lângă ușa unui birou" width="600" height="400" />
+        <p>Ușa se deschide cu cartelă, cod sau amprentă. Potrivit pentru birouri și blocuri: știi oricând cine a intrat și când.</p>
+        <p class="pret">Preț orientativ: de la 900 lei / ușă, cu montaj</p>
+      </section>
+
+      <!-- Serviciul 4 -->
+      <section id="interfon" class="card">
+        <h2>Interfoane video</h2>
+        <img src="img/interfon.jpg" alt="Interfon video cu ecran, montat pe peretele unui hol" width="600" height="400" />
+        <p>Vezi cine sună la poartă și deschizi direct din casă sau de pe telefon, chiar și când nu ești acasă.</p>
+        <p class="pret">Preț orientativ: de la 650 lei, cu montaj</p>
+      </section>
+
+      </div>
+      <!-- aici se termină grila cu servicii -->
+
+      <p><a href="contact.html" class="buton">Cere o ofertă gratuită</a></p>
+    </main>
+
+    <!-- ===== SUBSOL: este la fel pe toate paginile ===== -->
+    <footer>
+      <p>&copy; 2026 NexTech Sisteme de Securitate · Oradea</p>
+      <p>
+        <a href="mailto:contact@nextech.ro">contact@nextech.ro</a> ·
+        <a href="tel:+40700000000">0700 000 000</a>
+      </p>
+    </footer>
+  </body>
+</html>
