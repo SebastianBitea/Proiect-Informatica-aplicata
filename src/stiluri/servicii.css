@@ -1,0 +1,33 @@
+/* Stilurile paginii Servicii (le folosește doar PaginaServicii.jsx) */
+
+/* Grila: atâtea coloane câte încap, fiecare de minimum 250px.
+   Pe telefon iese o singură coloană, pe laptop 2-4, fără media query. */
+.grila-servicii {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.card-serviciu {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 16px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.card-serviciu img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;      /* poza umple spațiul fără să se deformeze */
+  border-radius: 8px;
+}
+
+.card-serviciu h2 {
+  font-size: 1.2rem;
+  margin: 12px 0 6px;
+}
+
+.card-serviciu .pret {
+  font-weight: bold;
+}
